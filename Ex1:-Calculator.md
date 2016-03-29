@@ -3,3 +3,5 @@ This project is a simple calculator (not cientific) with GUI. As for this versio
 There are two packages: the ui package (which will contain the graphics coding) and the engine (which contains the working code)
 
 Feel free to edit the main within the Calculator.ui.MainFrame class to see how it works
+
+This exercise was made with 4 commits
