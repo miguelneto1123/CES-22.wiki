@@ -1,0 +1,1 @@
+This project hold 4 classes: a superclass (Shape) and 3 subclasses (Circle, Square, Shape). It only illustrates inheritance and showcases Constructors and method overriding
